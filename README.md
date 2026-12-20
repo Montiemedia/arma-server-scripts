@@ -1,3 +1,8 @@
+# 🛑 PROJEKT EINGESTELLT / ARCHIVIERT (Stand: 20.12.2026)
+
+Dieses Projekt wurde bewusst beendet und eingefroren. Es findet keine Weiterentwicklung, Wartung oder Fehlerbehebung mehr statt.
+Verwende Code mit Vorsicht.
+
 # TF133 Arma 3 Server Toolkit
 
 Linux-Toolkit für einen modifizierten Arma-3-Dedicated-Server der Task Force 133. Das Repository fasst die bisher gebauten Server-Skripte, Modverwaltung, systemd-Services, Diagnose, Backups und das Webpanel zusammen.
